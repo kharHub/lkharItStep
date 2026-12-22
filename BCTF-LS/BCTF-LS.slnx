@@ -2,4 +2,6 @@
   <Project Path="Lesson1/Lesson1.csproj" />
   <Project Path="Lesson2/Lesson2.csproj" Id="cb1d0cd7-cd4b-4f57-8bce-35ee608115f9" />
   <Project Path="Lesson3/Lesson3.csproj" Id="eaf4e33d-aeec-416b-ab47-72cbe9f877e1" />
+  <Project Path="Lesson4/Lesson4.csproj" Id="e5f68904-9dae-4bf3-8eb7-a28869cdf080" />
+  <Project Path="Lesson5/Lesson5.csproj" Id="fcc86532-ecb1-420f-9026-036a4d41ce49" />
 </Solution>
